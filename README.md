@@ -1,7 +1,5 @@
 ## Hi there 👋
-
-
-- 🌱 I’m currently le<div align="center">
+<div align="center">
   <img src="./desk-monitor.svg" alt="Welcome to Vicky 07 GitHub Profile" width="100%" />
 </div>
 
